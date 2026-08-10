@@ -1,18 +1,22 @@
 # Reusable AI Template
 
-A reusable Python project template that I built as the foundation for future AI engineering and machine learning projects.
+A reusable Python project template for future AI engineering and machine-learning projects.
 
 It provides a clean starting point with testing, linting, logging, configuration, GitHub Actions, and Docker already configured.
 
+## AI-assisted learning
+
+This was an AI-assisted learning project. I directed the work, reviewed and tested the implementation, and documented the concepts I learned.
+
 ## Features
 
-- 📁 `src` layout
-- 🧪 `pytest`
-- ✨ Ruff (formatting & linting)
-- 📝 Logging
-- ⚙️ YAML configuration
-- 🤖 GitHub Actions (CI)
-- 🐳 Docker
+* 📁 `src` layout
+* 🧪 `pytest`
+* ✨ Ruff (formatting & linting)
+* 📝 Logging
+* ⚙️ YAML configuration
+* 🤖 GitHub Actions (CI)
+* 🐳 Docker
 
 ## Quick Start
 
@@ -42,9 +46,7 @@ docker run --rm reusable-ai-template
 
 ## Learning Notes
 
-I wrote short summary notes covering the main concepts I learned while building this project.
-
-➡️ **AI Notes:** https://github.com/nahom-mersha/ai-notes
+Short summary notes covering the main concepts I learned while working on this project are available at: https://github.com/nahom-mersha/ai-notes/tree/main/Project%200%20-%20Reusable%20AI%20Project%20Template.
 
 ## Purpose
 
